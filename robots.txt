@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /for-planners
+Disallow: /api/
+
+Sitemap: https://clubinfinity.in/sitemap.xml

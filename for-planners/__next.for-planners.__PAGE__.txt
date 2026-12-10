@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/club-infinity-preview/_next/static/chunks/41parh8iqt431.js"
+4:"/club-infinity-preview/_next/static/chunks/37coiupdesigo.js"
+5:"/club-infinity-preview/_next/static/chunks/1mkadmvouw1zi.js"
+6:"/club-infinity-preview/_next/static/chunks/0j9928vaiiy44.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/club-infinity-preview/_next/static/chunks/0ieq71w31sp7k.js"
+e:I[6087,["$3","$4","$5","$6","$d"],"PlannerPortal"]
+f:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5","$6"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 py-12 lg:py-16 flex flex-col gap-12","children":[["$","header",null,{"className":"flex flex-col gap-4 max-w-4xl","children":[["$","p",null,{"className":"font-sans text-xs uppercase tracking-[0.2em] text-accent-gold","children":"The Velvet Rope · Agency & Family-Office Mode (Noindex)"}],["$","h1",null,{"className":"font-display text-4xl sm:text-5xl lg:text-[54px] font-medium leading-[1.08] tracking-[-0.02em] text-ink-primary","children":"Production Specifications & Technical Advance"}],["$","p",null,{"className":"text-base sm:text-lg leading-[1.6] text-ink-muted max-w-[64ch]","children":"Built for event directors, private chefs, acoustic engineers, and executive PAs planning seamless buyouts 24 minutes outside Vadodara."}]]}],["$","$Le",null,{}]]}],[["$","script","script-0",{"src":"/club-infinity-preview/_next/static/chunks/0ieq71w31sp7k.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$b"}}]]
+1:[["children",{"s":"for-planners","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"For Principals & Planners — Velvet Rope Production Portal | Club Infinity"}],["$","meta","1",{"name":"description","content":"Discreet technical specifications, 63A/125kVA power distribution, supercar clearance tolerances, NDA gate protocols, and 72-hour site reconnaissance."}],["$","meta","2",{"name":"keywords","content":"Creative Event Space Vadodara,Art Exhibition Venue Vadodara,Corporate Offsite Venue near Vadodara,Luxury Outdoor Event Space Gujarat,Private Supper Club Venue Vadodara,SilverOak Projects Club Infinity"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://clubinfinity.in/for-planners/"}],["$","meta","5",{"property":"og:title","content":"Club Infinity — A Creative Event Space | Vadodara"}],["$","meta","6",{"property":"og:description","content":"Architecture, nature, and bespoke creative gatherings amidst the Mahi River ravines, 20 km from Vadodara."}],["$","meta","7",{"property":"og:url","content":"https://clubinfinity.in/"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Club Infinity — A Creative Event Space | Vadodara"}],["$","meta","11",{"name":"twitter:description","content":"Architecture, nature, and bespoke creative gatherings amidst the Mahi River ravines, 20 km from Vadodara."}],["$","link","12",{"rel":"icon","href":"/club-infinity-preview/favicon.ico?favicon.2d3yv_913-heh.ico","sizes":"64x64","type":"image/x-icon"}],["$","$L17","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$b"}},"a":"$@19","u":"$@1a","b":"ijL8frPpI0ze150AVXNah"}
+11:null
+1a:true
+b:300
+b:C
+19:0
+9:"$undefined"
+18:"$undefined"
+12:"$undefined"

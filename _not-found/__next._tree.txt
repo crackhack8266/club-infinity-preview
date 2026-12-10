@@ -1,0 +1,4 @@
+:HL["/club-infinity-preview/_next/static/chunks/27d8mc8m4kxia.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"ijL8frPpI0ze150AVXNah","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
