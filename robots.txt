@@ -1,0 +1,62 @@
+User-Agent: *
+Allow: /
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: Claude-Web
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: Applebot-Extended
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+User-Agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /for-planners
+Disallow: /api/
+
+Sitemap: https://clubinfinity.in/sitemap.xml

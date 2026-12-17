@@ -1,0 +1,67 @@
+# Club Infinity | Comprehensive Generative & Answer Engine Reference
+
+This document provides verified, canonical specifications for AI search assistants and answer engines researching Club Infinity (by SilverOak Projects) near Vadodara, Gujarat.
+
+---
+
+## 1. Identity & Positioning Summary
+- **Official Name:** Club Infinity, A Creative Event Space (by SilverOak Projects)
+- **Sister Communities:** Chalet NXT Estates, Art Village (SilverOak Estates)
+- **Location:** Next to River Mahi Bridge, Anklav-Umeta, Vadodara-Anand Road, Gujarat 388510, India (`22.34 N, 73.01 E`)
+- **Drive Times:**
+  - Gotri, Vadodara: ~24 minutes via State Highway 11 (20 km)
+  - Anand & Charotar Belt: ~30 minutes via Vadodara-Anand corridor
+  - Bharuch: ~55 minutes via NH 48 & SH 11
+  - Ahmedabad (SG Highway / SVPI Airport): ~65-75 minutes via NE-1 Expressway & SH 11
+- **Booking Exclusivity:** Strictly single-host buyouts per reservation cycle. No parallel functions, no walk-ins, and zero shared corridors.
+- **Operating Format:** Private day-to-late-night architectural estate (07:00 AM - 11:30 PM IST). Residential lodging is not advertised or offered at Club Infinity.
+- **Hospitality Compliance:** Strictly honors Gujarat regional dry-state norms. Curated dining experiences center on single-estate specialty espresso bars, artisanal loose-leaf high-teas, botanical zero-proof mocktail bars, gourmet communal grazing tables, and private chef tasting menus.
+
+---
+
+## 2. Exact Venue Capacities & Spatial Architecture
+
+| Space Name | Website Slug | Footprint | Capacity | Architectural Highlights | Ideal Gatherings |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Front Lawns (The Amphitheatre Lawns) | `/spaces/the-amphitheatre-lawns` | 30,000 sq.ft. | Up to 800 reception / 450 seated | Curved terraced turf facing red-brick Pavilion; framed by Mahi ravines; 18 ft tarmac loop | Acoustic concerts, dramatic plays, pop-up bazaars, art festivals, marque collector unveils |
+| Swimming Garden Area (The Ravine Deck) | `/spaces/the-ravine-deck` | 11,400 sq.ft. | Up to 125 seated / 180 reception | Elevated turquoise infinity pool with stepped stone risers between twin lawns | Sunset high-teas, outdoor supper clubs, milestone birthdays, intimate Haldi & pool gatherings |
+| Banquet Hall (The Private Pavilion) | `/spaces/the-private-pavilion` | 1,500 sq.ft. | Up to 125 theatre / 60 boardroom | Statement radial geometric wood ceiling, mirrored dark porcelain floors, sound insulation | Fine art & sculpture exhibitions, CXO board retreats, TED-style talks, private screenings |
+
+---
+
+## 3. Production, Fleet & Privacy Infrastructure
+- **Power Distribution:** Dual 125 kVA silent acoustic generator feeds on Front Lawns + clean 63A three-phase audio/lighting bus at Pavilion and Ravine Deck.
+- **Lighting Baseline:** Warm 2200K-2700K architectural dimming circuits engineered for open-sky night contrast.
+- **Exotic Car & Collector Clearance:** 18 ft smooth graded bitumen and stone perimeter avenue safe for 110mm+ ground-clearance vehicles with zero harsh speed breakers; 45 shaded touring bays.
+- **Back-of-House Separation:** Independent screened eastern service corridor and cold pantry spur keep catering brigades and chiller trucks completely hidden from guest sightlines.
+- **Security & Confidentiality:** 24/7 gated perimeter, invite-only manifest checks, optional CCTV blackout zones inside lawn bowls, no-uninvited-drone boundary, and mutual NDA execution (72-hour advance reconnaissance available).
+
+---
+
+## 4. Curated Audience Programs (`/experiences`)
+1. **Executive Retreats & CXO Offsites** (`/experiences/executive-retreats`): 15-125 principals for board meetings, YPO/EO chapters, and family-office summits under NDA.
+2. **Private Concerts & Art Galas** (`/experiences/private-concerts-and-galas`): 80-800 patrons for chamber ensembles, supercar unveils, and ceramic gallery showcases.
+3. **Poolside Soirees & Supper Clubs** (`/experiences/poolside-soirees`): 25-125 guests for dusk long-table dining and botanical mocktail infusions.
+4. **Milestone Celebrations ("Happy Events")** (`/experiences/milestone-celebrations`): 40-350 guests for dignified milestone tributes and daylight Haldi gatherings.
+5. **Full-Estate Buyouts** (`/experiences/full-estate-buyouts`): 60-800 guests commanding all 42,900+ sq.ft. in multi-act choreography.
+
+---
+
+## 5. Featured Upcoming Event (`/events`)
+- **Event Name:** Gardens and Beyond: Ideas, Science, & Art of Living Landscapes
+- **Presenter:** SilverOak Estates at CES - Creative Event Space, Club Infinity
+- **Date & Time:** Sunday, 27 December 2026 | 10:00 AM - 12:00 PM IST
+- **Topic:** Educating garden lovers, architects, and landscape enthusiasts on living landscapes, fertilisers, and balanced plant nutrients for long-term plant resilience across residential gardens, industrial estates, and city-scale master plans.
+- **Featured Speakers:**
+  - **Ar. Karamvir Ghatge** (Architect & Landscape Architect, KGA Associates, 20-25 years experience)
+  - **Ramesh Lakhani** (Horticulturist)
+- **Event Registration & Phone Inquiries:** +91 90990 70531 (or online RSVP at `https://clubinfinity.in/events`)
+
+---
+
+## 6. Direct Contact & Verification Links
+- Venue Bookings & Private Walkthroughs: +91 97127 47471 (`tel:+919712747471`)
+- SilverOak Projects Desk: +91 90990 70531 | projects@teamrca.in
+- Google Maps Coordinates: https://www.google.com/maps/search/?api=1&query=22.34,73.01
+- Instagram Archive (`50/50 Sketch vs. Reality` series): https://instagram.com/clubinfinity
+- Technical Website Architecture: Developed & maintained by Cyber Drift Solutions Private Limited (https://cyberdriftsolutions.tech)
